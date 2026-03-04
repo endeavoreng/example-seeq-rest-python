@@ -1,0 +1,36 @@
+# Seeq REST API Configuration Template
+#
+# Copy this file to config.yaml and fill in your Seeq server details.
+# DO NOT commit config.yaml with real credentials!
+
+seeq:
+  # Seeq server URL (required)
+  url: "https://your-seeq-server.com"
+
+  # ============================================================================
+  # Authentication Method 1: Username/Password
+  # ============================================================================
+  # Use your Seeq username and password for authentication
+  username: "your-username"
+  password: "your-password"
+
+  # ============================================================================
+  # Authentication Method 2: Access Key (alternative - recommended for scripts)
+  # ============================================================================
+  # Generate access keys from your Seeq user profile.
+  # Access keys use the same login flow as username/password but are longer-lived.
+  # Note that access keys are not compatible with username/password and can be put in the above section.
+  # Uncomment these lines and comment out username/password above to use access keys:
+  #
+  # auth_token: "your-access-key"
+  # auth_token_secret: "your-access-key-secret"
+
+  # ============================================================================
+  # Optional: Authentication provider details
+  # ============================================================================
+  # Default values shown - only change if using custom auth provider
+  auth_provider_class: "Auth"
+  auth_provider_id: "Seeq"
+
+# Note: Both authentication methods use POST /api/auth/login and receive session tokens
+# The difference is that access keys are longer-lived credentials designed for automation

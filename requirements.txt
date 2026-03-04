@@ -1,0 +1,9 @@
+# Seeq REST API Examples - Python Dependencies
+#
+# Install with: pip install -r requirements.txt
+
+# HTTP requests
+requests>=2.31.0
+
+# YAML configuration file parsing
+PyYAML>=6.0
