@@ -127,7 +127,7 @@ The Seeq REST API uses session-based authentication:
    - `x-sq-auth: {sessionToken}`
    - `x-sq-csrf: {csrfToken}`
 3. **Authenticated Requests**: Include tokens in all subsequent requests
-4. **Logout**: POST to `/api/auth/logout` to invalidate session (best practice)
+4. **Logout**: DELETE to `/api/auth/login` to invalidate session (best practice)
 
 **Important Notes:**
 - Access keys authenticate the same way as username/password - both use `/api/auth/login`
@@ -167,7 +167,7 @@ The export tool automatically detects the item type and uses the appropriate API
 ## API Endpoints Used
 
 - `POST /api/auth/login` - Authentication (username/password or access key)
-- `POST /api/auth/logout` - Logout and invalidate session
+- `DELETE /api/auth/login` - Logout and invalidate session
 - `GET /api/system/ping` - Server connectivity check
 - `GET /api/datasources` - List datasources
 - `GET /api/items` - Search/list items
